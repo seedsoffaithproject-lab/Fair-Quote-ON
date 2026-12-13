@@ -1,0 +1,6 @@
+{
+  "name": "FairQuote ON",
+  "description": "Mobile-first quoting, Interac invoicing, expense logging, and Ontario CRA T2125 & HST tax radar for solo tradespeople and side-hustlers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

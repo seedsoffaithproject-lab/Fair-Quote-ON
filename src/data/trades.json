@@ -1,0 +1,506 @@
+[
+  {
+    "id": "house_cleaning",
+    "label": "House Cleaning",
+    "suggestedTargetHourlyCAD": 36,
+    "supportsMinCalloutToggle": true,
+    "defaultMinCalloutEnabled": false,
+    "minCalloutHours": 2,
+    "jobTemplates": [
+      {
+        "id": "hc_3bed_standard",
+        "name": "3-Bed Standard Clean",
+        "defaultHours": 4,
+        "minCalloutHours": 2,
+        "description": "Kitchen, 2 baths, bedrooms, living spaces, vacuum & mop."
+      },
+      {
+        "id": "hc_deep_clean",
+        "name": "Deep Clean / Move-Out",
+        "defaultHours": 6.5,
+        "minCalloutHours": 3,
+        "description": "Baseboards, inside cabinets, grout detail, interior appliances."
+      },
+      {
+        "id": "hc_biweekly",
+        "name": "Bi-Weekly Maintenance Visit",
+        "defaultHours": 3,
+        "minCalloutHours": 2,
+        "description": "Recurring upkeep clean for regular residential clients."
+      }
+    ],
+    "defaultSupplies": [
+      {
+        "id": "hc_sup_spray",
+        "name": "All-purpose & bathroom disinfectant refills",
+        "estimatedCostCAD": 14,
+        "taxableHST": true,
+        "defaultStatus": "Have on hand"
+      },
+      {
+        "id": "hc_sup_micro",
+        "name": "Microfibre cloth pack & scrub sponges",
+        "estimatedCostCAD": 16,
+        "taxableHST": true,
+        "defaultStatus": "Need to buy"
+      },
+      {
+        "id": "hc_sup_gloves",
+        "name": "Nitrile gloves & garbage bags",
+        "estimatedCostCAD": 11,
+        "taxableHST": true,
+        "defaultStatus": "Have on hand"
+      }
+    ],
+    "scopeAddons": [
+      { "id": "hc_add_oven", "label": "Inside oven degrease", "priceCAD": 35 },
+      { "id": "hc_add_fridge", "label": "Inside fridge clean", "priceCAD": 30 },
+      { "id": "hc_add_windows", "label": "Interior window tracks & glass", "priceCAD": 45 },
+      { "id": "hc_add_laundry", "label": "1 load wash, dry & fold", "priceCAD": 20 }
+    ],
+    "baseBenchmark": {
+      "unit": "per_hr",
+      "unitLabel": "/ hr",
+      "low": 30,
+      "typical": 38,
+      "high": 48,
+      "secondaryNote": "3-bed standard clean",
+      "secondaryLow": 160,
+      "secondaryTypical": 215,
+      "secondaryHigh": 270,
+      "secondaryUnitLabel": "/ job",
+      "isPlaceholder": false
+    },
+    "taxDeductiblePrompts": [
+      {
+        "category": "Supplies",
+        "examples": "Cleaners, disinfectants, microfibre cloths, mop heads, vacuum bags, nitrile gloves",
+        "tip": "Direct cleaning consumables used on client homes."
+      },
+      {
+        "category": "Motor vehicle expenses",
+        "examples": "Gas, insurance, maintenance, winter tires (prorated by business km log)",
+        "tip": "Log round-trip km between jobs; CRA accepts actual prorated expenses on Form T2125."
+      },
+      {
+        "category": "Small tools & safety gear",
+        "examples": "HEPA vacuum, steam mop, caddy, knee pads, non-slip work shoes",
+        "tip": "Small equipment under $500 generally deducts cleanly as supplies/small tools."
+      },
+      {
+        "category": "Advertising & admin",
+        "examples": "Flyers, local Facebook ads, business cards, work phone portion",
+        "tip": "Keep digital receipts for local neighbourhood ads and booking tools."
+      }
+    ]
+  },
+  {
+    "id": "lawn_snow",
+    "label": "Lawn & Snow Care",
+    "suggestedTargetHourlyCAD": 45,
+    "supportsMinCalloutToggle": true,
+    "defaultMinCalloutEnabled": false,
+    "minCalloutHours": 1,
+    "jobTemplates": [
+      {
+        "id": "ls_driveway_snow",
+        "name": "Standard Driveway Clear",
+        "defaultHours": 1,
+        "minCalloutHours": 1,
+        "description": "Double-car driveway snow clearing + windrow cleanup."
+      },
+      {
+        "id": "ls_lawn_cut",
+        "name": "Residential Lawn Cut & Trim",
+        "defaultHours": 1.25,
+        "minCalloutHours": 1,
+        "description": "Mow front/back lawn, string-trim edges, blow off walkways."
+      },
+      {
+        "id": "ls_seasonal_cleanup",
+        "name": "Spring / Fall Yard Cleanup",
+        "defaultHours": 3.5,
+        "minCalloutHours": 2,
+        "description": "Leaf clearing, garden bed edging, branch bundling & yard waste bagging."
+      }
+    ],
+    "defaultSupplies": [
+      {
+        "id": "ls_sup_salt",
+        "name": "Ice melt / driveway salt (20 kg bag)",
+        "estimatedCostCAD": 18,
+        "taxableHST": true,
+        "defaultStatus": "Need to buy"
+      },
+      {
+        "id": "ls_sup_fuel",
+        "name": "Mower / snowblower fuel & 2-cycle oil",
+        "estimatedCostCAD": 14,
+        "taxableHST": true,
+        "defaultStatus": "Have on hand"
+      },
+      {
+        "id": "ls_sup_bags",
+        "name": "Kraft yard waste bags (10-pack)",
+        "estimatedCostCAD": 9,
+        "taxableHST": true,
+        "defaultStatus": "Have on hand"
+      }
+    ],
+    "scopeAddons": [
+      { "id": "ls_add_walk_salt", "label": "Walkway + ice melt salt", "priceCAD": 25 },
+      { "id": "ls_add_heavy_drift", "label": "Heavy snow drift / end-of-driveway", "priceCAD": 45 },
+      { "id": "ls_add_hedge", "label": "Front hedge trim & haul", "priceCAD": 40 },
+      { "id": "ls_add_waste_haul", "label": "Extra yard waste bag haul-away", "priceCAD": 20 }
+    ],
+    "baseBenchmark": {
+      "unit": "per_job",
+      "unitLabel": "/ visit",
+      "low": 40,
+      "typical": 65,
+      "high": 90,
+      "secondaryNote": "Walkway/salt chip typically +$20 to +$45",
+      "isPlaceholder": false
+    },
+    "taxDeductiblePrompts": [
+      {
+        "category": "Supplies",
+        "examples": "Ice melt salt, trimmer line, kraft yard bags, mower/blower fuel & oil",
+        "tip": "Keep hardware store receipts itemized for salt and consumables."
+      },
+      {
+        "category": "Motor vehicle expenses",
+        "examples": "Truck/van fuel, trailer hitch upkeep, winter tires, commercial insurance portion",
+        "tip": "Log every client route and supply run in Expenses to substantiate business km."
+      },
+      {
+        "category": "Small tools & safety gear",
+        "examples": "Snow shovel, ear protection, CSA safety boots, trimmer blades, gloves",
+        "tip": "Workwear and PPE required for outdoor jobs qualify as business expenses."
+      },
+      {
+        "category": "Advertising & admin",
+        "examples": "Door hangers, yard signs, local classifieds, invoicing software",
+        "tip": "Track promotional print runs and local listing boosts."
+      }
+    ]
+  },
+  {
+    "id": "handyperson",
+    "label": "Handyperson",
+    "suggestedTargetHourlyCAD": 62,
+    "supportsMinCalloutToggle": true,
+    "defaultMinCalloutEnabled": true,
+    "minCalloutHours": 2,
+    "jobTemplates": [
+      {
+        "id": "hp_small_repair",
+        "name": "Small Home Repair Visit",
+        "defaultHours": 2,
+        "minCalloutHours": 2,
+        "description": "Door hardware, drywall patch, caulking, shelving or minor fixture swap."
+      },
+      {
+        "id": "hp_furniture_mount",
+        "name": "TV Mount & Flat-Pack Assembly",
+        "defaultHours": 2.5,
+        "minCalloutHours": 2,
+        "description": "Stud-anchored wall mounting, cord concealment, furniture build."
+      },
+      {
+        "id": "hp_half_day",
+        "name": "Half-Day Punch List",
+        "defaultHours": 4,
+        "minCalloutHours": 2,
+        "description": "Multi-item homeowner maintenance checklist in one trip."
+      }
+    ],
+    "defaultSupplies": [
+      {
+        "id": "hp_sup_fasteners",
+        "name": "Heavy-duty anchors, screws & caulking",
+        "estimatedCostCAD": 22,
+        "taxableHST": true,
+        "defaultStatus": "Need to buy"
+      },
+      {
+        "id": "hp_sup_patch",
+        "name": "Drywall compound, tape & sanding sponge",
+        "estimatedCostCAD": 18,
+        "taxableHST": true,
+        "defaultStatus": "Have on hand"
+      },
+      {
+        "id": "hp_sup_blades",
+        "name": "Utility blades & drill bits",
+        "estimatedCostCAD": 15,
+        "taxableHST": true,
+        "defaultStatus": "Have on hand"
+      }
+    ],
+    "scopeAddons": [
+      { "id": "hp_add_parts_run", "label": "Extra hardware store parts run", "priceCAD": 45 },
+      { "id": "hp_add_disposal", "label": "Old fixture / debris haul-away", "priceCAD": 35 },
+      { "id": "hp_add_paint_match", "label": "Paint touch-up coat", "priceCAD": 40 },
+      { "id": "hp_add_rush", "label": "Same-week urgent slot", "priceCAD": 50 }
+    ],
+    "baseBenchmark": {
+      "unit": "per_hr",
+      "unitLabel": "/ hr",
+      "low": 55,
+      "typical": 70,
+      "high": 85,
+      "secondaryNote": "Solo independent Ontario handyperson rate (2-hr min call-out common)",
+      "isPlaceholder": false
+    },
+    "taxDeductiblePrompts": [
+      {
+        "category": "Supplies",
+        "examples": "Fasteners, lumber, drywall mud, silicone, plumbing washers, paint",
+        "tip": "Client-specific materials passed through or consumed on site."
+      },
+      {
+        "category": "Motor vehicle expenses",
+        "examples": "Work vehicle mileage, parking fees, fuel, repairs (prorated by business use)",
+        "tip": "Hardware store supply runs count as business km."
+      },
+      {
+        "category": "Small tools & safety gear",
+        "examples": "Drill bits, saw blades, stud finder, safety glasses, work boots",
+        "tip": "Replaceable bits/blades and small hand tools under $500."
+      },
+      {
+        "category": "Advertising & admin",
+        "examples": "Liability insurance, local directory listings, business phone line",
+        "tip": "General liability insurance premiums are a key T2125 business deduction."
+      }
+    ]
+  },
+  {
+    "id": "mobile_auto",
+    "label": "Mobile Auto Care",
+    "suggestedTargetHourlyCAD": 58,
+    "supportsMinCalloutToggle": true,
+    "defaultMinCalloutEnabled": true,
+    "minCalloutHours": 1.5,
+    "jobTemplates": [
+      {
+        "id": "ma_interior_detail",
+        "name": "Full Interior Detail (SUV / Sedan)",
+        "defaultHours": 3,
+        "minCalloutHours": 1.5,
+        "description": "Deep vacuum, steam sanitize, carpet spot extract, dash/door dress."
+      },
+      {
+        "id": "ma_wash_wax",
+        "name": "Exterior Wash, Decon & Ceramic Seal",
+        "defaultHours": 2.5,
+        "minCalloutHours": 1.5,
+        "description": "Foam wash, iron decon, clay mitt, wheel barrels & 6-month sealant."
+      },
+      {
+        "id": "ma_tire_swap",
+        "name": "Driveway Seasonal Tire Swap (On Rims)",
+        "defaultHours": 1.5,
+        "minCalloutHours": 1.5,
+        "description": "4-wheel swap on rims, torque wrench check, tire pressure set."
+      }
+    ],
+    "defaultSupplies": [
+      {
+        "id": "ma_sup_chem",
+        "name": "APC, wheel cleaner & ceramic spray sealant",
+        "estimatedCostCAD": 24,
+        "taxableHST": true,
+        "defaultStatus": "Need to buy"
+      },
+      {
+        "id": "ma_sup_towels",
+        "name": "Plush drying towels & applicator pads",
+        "estimatedCostCAD": 18,
+        "taxableHST": true,
+        "defaultStatus": "Have on hand"
+      },
+      {
+        "id": "ma_sup_gloves",
+        "name": "Shop towels & nitrile gloves",
+        "estimatedCostCAD": 12,
+        "taxableHST": true,
+        "defaultStatus": "Have on hand"
+      }
+    ],
+    "scopeAddons": [
+      { "id": "ma_add_pet_hair", "label": "Heavy pet hair extraction", "priceCAD": 45 },
+      { "id": "ma_add_salt_stains", "label": "Winter road salt carpet flush", "priceCAD": 40 },
+      { "id": "ma_add_headlight", "label": "Headlight oxidation restore", "priceCAD": 55 },
+      { "id": "ma_add_engine", "label": "Engine bay wipe & dress", "priceCAD": 30 }
+    ],
+    "baseBenchmark": {
+      "unit": "per_hr",
+      "unitLabel": "/ hr",
+      "low": 50,
+      "typical": 65,
+      "high": 85,
+      "isPlaceholder": true,
+      "placeholderLabel": "Sample placeholder — edit with local rates"
+    },
+    "taxDeductiblePrompts": [
+      {
+        "category": "Supplies",
+        "examples": "Detailing soaps, degreasers, salt remover, ceramic sealants, shop towels",
+        "tip": "Bulk detailing chemicals and disposables go under Supplies."
+      },
+      {
+        "category": "Motor vehicle expenses",
+        "examples": "Mobile rig fuel, insurance, maintenance, winter tires (business km share)",
+        "tip": "Track driveway-to-driveway round trips carefully."
+      },
+      {
+        "category": "Small tools & safety gear",
+        "examples": "Extractor nozzles, torque wrench sockets, detailing brushes, knee mat",
+        "tip": "Small tools and safety eyewear/gloves for chemical handling."
+      },
+      {
+        "category": "Advertising & admin",
+        "examples": "Instagram/local ads, magnets/decals, booking site fees",
+        "tip": "Keep invoices from print shops and digital ads."
+      }
+    ]
+  },
+  {
+    "id": "pet_care",
+    "label": "Pet Care & Errands",
+    "suggestedTargetHourlyCAD": 32,
+    "supportsMinCalloutToggle": true,
+    "defaultMinCalloutEnabled": false,
+    "minCalloutHours": 1,
+    "jobTemplates": [
+      {
+        "id": "pc_dog_walk",
+        "name": "Solo Dog Walk & Drop-In (60 min)",
+        "defaultHours": 1,
+        "minCalloutHours": 1,
+        "description": "Pickup, 45–50 min brisk neighbourhood walk, water refill & photo text."
+      },
+      {
+        "id": "pc_house_pet_visit",
+        "name": "Weekend Pet Drop-In (2 Visits/Day)",
+        "defaultHours": 1.5,
+        "minCalloutHours": 1,
+        "description": "Morning & evening feeding, litter/yard scoop, mail & plant check."
+      },
+      {
+        "id": "pc_errand_run",
+        "name": "Senior Errands & Grocery Loop",
+        "defaultHours": 2,
+        "minCalloutHours": 1,
+        "description": "Pharmacy pickup, grocery run, unpack & light home assist."
+      }
+    ],
+    "defaultSupplies": [
+      {
+        "id": "pc_sup_bags",
+        "name": "Biodegradable waste bags & paw wipes",
+        "estimatedCostCAD": 10,
+        "taxableHST": true,
+        "defaultStatus": "Need to buy"
+      },
+      {
+        "id": "pc_sup_treats",
+        "name": "Training treats & sanitizer",
+        "estimatedCostCAD": 12,
+        "taxableHST": true,
+        "defaultStatus": "Have on hand"
+      }
+    ],
+    "scopeAddons": [
+      { "id": "pc_add_second_pet", "label": "Extra dog / pet in home", "priceCAD": 15 },
+      { "id": "pc_add_holiday", "label": "Statutory holiday visit", "priceCAD": 20 },
+      { "id": "pc_add_extra_stop", "label": "Additional errand stop", "priceCAD": 18 }
+    ],
+    "baseBenchmark": {
+      "unit": "per_hr",
+      "unitLabel": "/ hr",
+      "low": 26,
+      "typical": 34,
+      "high": 45,
+      "isPlaceholder": true,
+      "placeholderLabel": "Sample placeholder — edit with local rates"
+    },
+    "taxDeductiblePrompts": [
+      {
+        "category": "Supplies",
+        "examples": "Waste bags, paw wipes, backup leashes, sanitizer, treats",
+        "tip": "Pet-care consumables bought specifically for client animals."
+      },
+      {
+        "category": "Motor vehicle expenses",
+        "examples": "Client home visit km, errand driving, seat covers/pet barrier",
+        "tip": "Log client-to-client mileage on the Expenses tab."
+      },
+      {
+        "category": "Small tools & safety gear",
+        "examples": "All-weather jacket, traction cleats for icy sidewalks, headlamp",
+        "tip": "Safety gear needed for winter walking conditions."
+      },
+      {
+        "category": "Advertising & admin",
+        "examples": "Pet-sitter liability insurance, business cards, community board flyers",
+        "tip": "Keep receipts for bonding/insurance and local promo."
+      }
+    ]
+  },
+  {
+    "id": "custom_trade",
+    "label": "Custom Trade",
+    "suggestedTargetHourlyCAD": 45,
+    "supportsMinCalloutToggle": true,
+    "defaultMinCalloutEnabled": false,
+    "minCalloutHours": 1,
+    "jobTemplates": [
+      {
+        "id": "ct_custom_job",
+        "name": "Custom Service Job",
+        "defaultHours": 2,
+        "minCalloutHours": 1,
+        "description": "Edit hours, supplies, and rate to match your trade."
+      }
+    ],
+    "defaultSupplies": [],
+    "scopeAddons": [
+      { "id": "ct_add_materials", "label": "Extra materials / parts", "priceCAD": 30 },
+      { "id": "ct_add_rush", "label": "Priority turnaround", "priceCAD": 40 }
+    ],
+    "baseBenchmark": {
+      "unit": "per_hr",
+      "unitLabel": "/ hr",
+      "low": 35,
+      "typical": 50,
+      "high": 70,
+      "isPlaceholder": true,
+      "placeholderLabel": "Sample placeholder — edit with local rates"
+    },
+    "taxDeductiblePrompts": [
+      {
+        "category": "Supplies",
+        "examples": "Job-specific materials, packaging, and consumables",
+        "tip": "Keep itemized receipts showing pre-tax price and 13% HST."
+      },
+      {
+        "category": "Motor vehicle expenses",
+        "examples": "Fuel, maintenance, insurance, parking (prorated by business km)",
+        "tip": "Log round-trip business routes throughout the year."
+      },
+      {
+        "category": "Small tools & safety gear",
+        "examples": "Hand tools, PPE, protective footwear, measuring gear",
+        "tip": "Tools directly required to deliver your service."
+      },
+      {
+        "category": "Advertising & admin",
+        "examples": "Website, local ads, liability insurance, bookkeeping",
+        "tip": "Track recurring admin and promotional expenses."
+      }
+    ]
+  }
+]
